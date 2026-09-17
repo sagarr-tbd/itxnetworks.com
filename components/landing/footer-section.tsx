@@ -62,9 +62,11 @@ export function FooterSection() {
                 {company.email}
               </a>
             </p>
-            {/* Phone to be added later
-            <p className="font-mono text-[11px] text-[#5a5a5a] mt-2">{company.phone}</p>
-            */}
+            {company.addresses && company.addresses.length > 0 && (
+              <p className="font-mono text-[11px] text-[#5a5a5a] mt-2 leading-relaxed max-w-xs">
+                {company.addresses[0]}
+              </p>
+            )}
             {/* Social media links to be added later
             <div className="flex gap-5 mt-6">
               <a href="#" className="font-mono text-[10px] tracking-widest text-[#3a3a3a] hover:text-[#2196f3] transition-colors">

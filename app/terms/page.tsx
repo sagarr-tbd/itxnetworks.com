@@ -105,7 +105,9 @@ export default function TermsPage() {
                 <a href={`mailto:${company.email}`} className="text-[#2196f3] hover:underline">
                   {company.email}
                 </a>
-                .
+                {company.addresses && company.addresses.length > 0 && (
+                  <> or sent by post to {company.addresses[0]}.</>
+                )}
               </p>
             </div>
           </div>

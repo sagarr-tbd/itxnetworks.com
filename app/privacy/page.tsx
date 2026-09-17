@@ -114,7 +114,9 @@ export default function PrivacyPage() {
                 <a href={`mailto:${company.email}`} className="text-[#2196f3] hover:underline">
                   {company.email}
                 </a>
-                .
+                {company.addresses && company.addresses.length > 0 && (
+                  <> or write to us at {company.addresses[0]}.</>
+                )}
               </p>
             </div>
           </div>

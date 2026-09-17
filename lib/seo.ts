@@ -157,6 +157,15 @@ export function organizationSchema() {
     email: company.email,
     foundingDate: String(company.establishedYear),
     description: company.description,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress:
+        "5th Floor, Vijaya Towers, 100 Feet Rd, above Big Cup Theory Cafe, Chanda Naik Nagar, Madhapur",
+      addressLocality: "Hyderabad",
+      addressRegion: "Telangana",
+      postalCode: "500081",
+      addressCountry: "IN",
+    },
     areaServed: {
       "@type": "Country",
       name: company.targetCountry,
@@ -323,6 +332,15 @@ export function contactPageSchema(title: string, description: string, path: stri
       name: company.brandName,
       url: siteUrl,
       email: company.email,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress:
+          "5th Floor, Vijaya Towers, 100 Feet Rd, above Big Cup Theory Cafe, Chanda Naik Nagar, Madhapur",
+        addressLocality: "Hyderabad",
+        addressRegion: "Telangana",
+        postalCode: "500081",
+        addressCountry: "IN",
+      },
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "customer support",

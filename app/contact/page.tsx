@@ -62,6 +62,16 @@ export default function ContactPage() {
                 <span className="font-mono text-sm text-[#f2ede6]">{company.phone}</span>
               </div>
               */}
+              {company.addresses && company.addresses.length > 0 && (
+                <div className="border-b border-[#1e1e1e] px-6 py-5 row-hover">
+                  <span className="font-mono text-[10px] tracking-widest text-[#3a3a3a] block mb-2">
+                    OFFICE_ADDRESS
+                  </span>
+                  <p className="font-mono text-sm text-[#f2ede6] leading-relaxed">
+                    {company.addresses[0]}
+                  </p>
+                </div>
+              )}
               <div className="px-6 py-5 row-hover">
                 <span className="font-mono text-[10px] tracking-widest text-[#3a3a3a] block mb-2">
                   BUSINESS_HOURS
@@ -69,12 +79,6 @@ export default function ContactPage() {
                 <span className="font-mono text-sm text-[#f2ede6]">{company.businessHours}</span>
               </div>
             </div>
-
-            {/* Office addresses to be added later
-            <div className="mt-8">
-              <span className="sys-tag">OFFICE_ADDRESSES</span>
-            </div>
-            */}
           </div>
 
           <div>
