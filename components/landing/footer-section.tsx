@@ -67,16 +67,30 @@ export function FooterSection() {
                 {company.addresses[0]}
               </p>
             )}
-            {/* Social media links to be added later
-            <div className="flex gap-5 mt-6">
-              <a href="#" className="font-mono text-[10px] tracking-widest text-[#3a3a3a] hover:text-[#2196f3] transition-colors">
-                INSTAGRAM ↗
-              </a>
-              <a href="#" className="font-mono text-[10px] tracking-widest text-[#3a3a3a] hover:text-[#2196f3] transition-colors">
-                FACEBOOK ↗
-              </a>
-            </div>
-            */}
+            {(company.social?.instagram || company.social?.facebook) && (
+              <div className="flex gap-5 mt-6">
+                {company.social?.instagram && (
+                  <a
+                    href={company.social.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-[10px] tracking-widest text-[#3a3a3a] hover:text-[#2196f3] transition-colors"
+                  >
+                    INSTAGRAM ↗
+                  </a>
+                )}
+                {company.social?.facebook && (
+                  <a
+                    href={company.social.facebook}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-mono text-[10px] tracking-widest text-[#3a3a3a] hover:text-[#2196f3] transition-colors"
+                  >
+                    FACEBOOK ↗
+                  </a>
+                )}
+              </div>
+            )}
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">

@@ -16,8 +16,8 @@
   "addressesComment": "Office address",
   "logoPath": "/images/logo.png",
   "social": {
-    "instagram": null,
-    "facebook": null
+    "instagram": "https://www.instagram.com/itxnetworks",
+    "facebook": "https://www.facebook.com/itxnetworks/"
   },
   "socialComment": "Social media links to be added later",
   "businessHours": "Monday to Friday, 10:00 AM to 7:00 PM IST",

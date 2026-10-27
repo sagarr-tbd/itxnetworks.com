@@ -72,12 +72,41 @@ export default function ContactPage() {
                   </p>
                 </div>
               )}
-              <div className="px-6 py-5 row-hover">
+              <div className="border-b border-[#1e1e1e] px-6 py-5 row-hover">
                 <span className="font-mono text-[10px] tracking-widest text-[#3a3a3a] block mb-2">
                   BUSINESS_HOURS
                 </span>
                 <span className="font-mono text-sm text-[#f2ede6]">{company.businessHours}</span>
               </div>
+              {(company.social?.instagram || company.social?.facebook) && (
+                <div className="px-6 py-5 row-hover">
+                  <span className="font-mono text-[10px] tracking-widest text-[#3a3a3a] block mb-2">
+                    SOCIAL
+                  </span>
+                  <div className="flex gap-4">
+                    {company.social?.facebook && (
+                      <a
+                        href={company.social.facebook}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-sm text-[#2196f3] hover:underline"
+                      >
+                        Facebook ↗
+                      </a>
+                    )}
+                    {company.social?.instagram && (
+                      <a
+                        href={company.social.instagram}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-mono text-sm text-[#2196f3] hover:underline"
+                      >
+                        Instagram ↗
+                      </a>
+                    )}
+                  </div>
+                </div>
+              )}
             </div>
           </div>
 
